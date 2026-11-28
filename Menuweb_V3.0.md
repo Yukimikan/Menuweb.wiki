@@ -81,8 +81,8 @@ rt
 -- | -- | --
 画面数 | 8 | jsp単位
 機能数 | 6 | Service単位
-エンティティ数 | 2 | EntityClass
-テーブル数 | 2 |  
+エンティティ数 | 3 | EntityClass
+テーブル数 | 3 |  
 ファイル数 | 1 | csvファイル
 
 
@@ -177,6 +177,7 @@ No | クラス名 | 型 | メンバ
 -- | -- | -- | --
 1 | ユーザ | String | ユーザIDを持つ
 2 | メニュー | MenuEntity |  
+3 | 店舗 | RestanrantEntity |  店舗IDを持つ
 
 
 
